@@ -12,6 +12,13 @@ public class HighScoreWins {
         System.out.print("Enter game score (format: Home:Visitor|21:9): ");
         String input = scanner.nextLine().trim();
 
+//  ( | ) TO SEPARATE TEAM NAMES FROM SCORES
+        String[] parts = input.split("\\|");
+
+        if (parts.length != 2) {
+            System.out.println("Invalid input format. Expected: Home:Visitor|21:9");
+            return;
+        }
 
     }
 }
