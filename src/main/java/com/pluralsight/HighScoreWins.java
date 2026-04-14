@@ -19,6 +19,18 @@ public class HighScoreWins {
             System.out.println("Invalid input format. Expected: Home:Visitor|21:9");
             return;
         }
+// SPLITS TEAMS ON COLON ( : )
+        String[] teams = parts[0].split(":");
+
+// SPLITS SCORES ON COLON ( : )
+        String[] scores = parts[1].split(":");
+
+        if (teams.length != 2 || scores.length != 2) {
+            System.out.println("Invalid input format. Expected: Home:Visitor|21:9");
+            return;
+        }
+
+
 
     }
 }
